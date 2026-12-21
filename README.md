@@ -1,5 +1,7 @@
 ### Menger Wen (Jie Wen / 文杰)
 
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](LICENSE)
+
 Quantitative systems, market microstructure & AI engineering — CUHK-Shenzhen Financial Engineering ’28 · UC Berkeley Fall 2025.
 
 I build high-throughput quantitative research systems in C++ and Python, study empirical asset pricing and language-model interpretability, and ship local-first AI and web tools I use every day. Currently on a gap year in Shanghai for full-time China A-share Level-2 microstructure research.
